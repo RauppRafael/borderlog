@@ -1,0 +1,14 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "extends": ["//"],
+  "tasks": {
+    "start": {
+      "passThroughEnv": [
+        "NODE_ENV",
+        "HOST",
+        "NITRO_PORT",
+        "NUXT_PUBLIC_API_BASE"
+      ]
+    }
+  }
+}

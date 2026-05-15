@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Public Sans', sans-serif;
+
+  --color-fire-50: #FFF6E0;
+  --color-fire-100: #FFBA08;
+  --color-fire-200: #FAA307;
+  --color-fire-300: #F48C06;
+  --color-fire-400: #E85D04;
+  --color-fire-500: #DC2F02;
+  --color-fire-600: #D00000;
+  --color-fire-700: #9D0208;
+  --color-fire-800: #6A040F;
+  --color-fire-900: #370617;
+  --color-fire-950: #03071E;
+}
+
+/* Warm light theme — less harsh than pure white */
+.light {
+  --ui-bg: oklch(97% 0.01 70);
+  --ui-bg-elevated: oklch(98.5% 0.007 70);
+  --ui-bg-muted: oklch(94% 0.015 70);
+  --ui-bg-accented: oklch(95% 0.012 70);
+  --ui-border: oklch(88% 0.02 60);
+  --ui-border-muted: oklch(91% 0.015 60);
+  --ui-border-accented: oklch(83% 0.025 60);
+}
+
+/* Warm dark mode text */
+.dark {
+  --ui-text-muted: oklch(78% 0.03 60);
+  --ui-text-dimmed: oklch(65% 0.035 60);
+}
