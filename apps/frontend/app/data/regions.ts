@@ -1,0 +1,54 @@
+/**
+ * Continental region for each country code. Used by /countries to offer a
+ * regional browse option alongside the alphabetical list.
+ *
+ * Categories are coarse and traveler-oriented rather than strictly UN M49:
+ * Middle East is carved out from Asia, and territories like Hong Kong are
+ * grouped with their geographic continent.
+ */
+export type Region = 'Africa' | 'Americas' | 'Asia' | 'Europe' | 'Middle East' | 'Oceania'
+
+export const REGIONS: readonly Region[] = ['Europe', 'Americas', 'Asia', 'Middle East', 'Africa', 'Oceania']
+
+export const countryRegions: Record<string, Region> = {
+  AF: 'Asia', AL: 'Europe', DZ: 'Africa', AD: 'Europe', AO: 'Africa',
+  AG: 'Americas', AR: 'Americas', AM: 'Asia', AU: 'Oceania', AT: 'Europe',
+  AZ: 'Asia', BS: 'Americas', BH: 'Middle East', BD: 'Asia', BB: 'Americas',
+  BY: 'Europe', BE: 'Europe', BZ: 'Americas', BJ: 'Africa', BT: 'Asia',
+  BO: 'Americas', BA: 'Europe', BW: 'Africa', BR: 'Americas', BN: 'Asia',
+  BG: 'Europe', BF: 'Africa', BI: 'Africa', CV: 'Africa', KH: 'Asia',
+  CM: 'Africa', CA: 'Americas', CF: 'Africa', TD: 'Africa', CL: 'Americas',
+  CN: 'Asia', CO: 'Americas', KM: 'Africa', CG: 'Africa', CD: 'Africa',
+  CR: 'Americas', CI: 'Africa', HR: 'Europe', CU: 'Americas', CY: 'Europe',
+  CZ: 'Europe', DK: 'Europe', DJ: 'Africa', DM: 'Americas', DO: 'Americas',
+  EC: 'Americas', EG: 'Africa', SV: 'Americas', GQ: 'Africa', ER: 'Africa',
+  EE: 'Europe', SZ: 'Africa', ET: 'Africa', FJ: 'Oceania', FI: 'Europe',
+  FR: 'Europe', GA: 'Africa', GM: 'Africa', GE: 'Asia', DE: 'Europe',
+  GH: 'Africa', GR: 'Europe', GD: 'Americas', GT: 'Americas', GN: 'Africa',
+  GW: 'Africa', GY: 'Americas', HT: 'Americas', HN: 'Americas', HU: 'Europe',
+  IS: 'Europe', IN: 'Asia', ID: 'Asia', IR: 'Middle East', IQ: 'Middle East',
+  IE: 'Europe', IL: 'Middle East', IT: 'Europe', JM: 'Americas', JP: 'Asia',
+  JO: 'Middle East', KZ: 'Asia', KE: 'Africa', KI: 'Oceania', KP: 'Asia',
+  KR: 'Asia', KW: 'Middle East', KG: 'Asia', LA: 'Asia', LV: 'Europe',
+  LB: 'Middle East', LS: 'Africa', LR: 'Africa', LY: 'Africa', LI: 'Europe',
+  LT: 'Europe', LU: 'Europe', MG: 'Africa', MW: 'Africa', MY: 'Asia',
+  MV: 'Asia', ML: 'Africa', MT: 'Europe', MH: 'Oceania', MR: 'Africa',
+  MU: 'Africa', MX: 'Americas', FM: 'Oceania', MD: 'Europe', MC: 'Europe',
+  MN: 'Asia', ME: 'Europe', MA: 'Africa', MZ: 'Africa', MM: 'Asia',
+  NA: 'Africa', NR: 'Oceania', NP: 'Asia', NL: 'Europe', NZ: 'Oceania',
+  NI: 'Americas', NE: 'Africa', NG: 'Africa', MK: 'Europe', NO: 'Europe',
+  OM: 'Middle East', PK: 'Asia', PW: 'Oceania', PS: 'Middle East', PA: 'Americas',
+  PG: 'Oceania', PY: 'Americas', PE: 'Americas', PH: 'Asia', PL: 'Europe',
+  PT: 'Europe', QA: 'Middle East', RO: 'Europe', RU: 'Europe', RW: 'Africa',
+  KN: 'Americas', LC: 'Americas', VC: 'Americas', WS: 'Oceania', SM: 'Europe',
+  ST: 'Africa', SA: 'Middle East', SN: 'Africa', RS: 'Europe', SC: 'Africa',
+  SL: 'Africa', SG: 'Asia', SK: 'Europe', SI: 'Europe', SB: 'Oceania',
+  SO: 'Africa', ZA: 'Africa', SS: 'Africa', ES: 'Europe', LK: 'Asia',
+  SD: 'Africa', SR: 'Americas', SE: 'Europe', CH: 'Europe', SY: 'Middle East',
+  TW: 'Asia', TJ: 'Asia', TZ: 'Africa', TH: 'Asia', TL: 'Asia',
+  TG: 'Africa', TO: 'Oceania', TT: 'Americas', TN: 'Africa', TR: 'Europe',
+  TM: 'Asia', TV: 'Oceania', UG: 'Africa', UA: 'Europe', AE: 'Middle East',
+  GB: 'Europe', US: 'Americas', UY: 'Americas', UZ: 'Asia', VU: 'Oceania',
+  VA: 'Europe', VE: 'Americas', VN: 'Asia', YE: 'Middle East', ZM: 'Africa',
+  ZW: 'Africa', HK: 'Asia', MO: 'Asia', PR: 'Americas',
+}
