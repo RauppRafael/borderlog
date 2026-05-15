@@ -1,0 +1,22 @@
+{
+  "name": "BorderLog",
+  "short_name": "BorderLog",
+  "description": "Travel day tracker for digital nomads. Monitor the 183-day tax residency rule across countries.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

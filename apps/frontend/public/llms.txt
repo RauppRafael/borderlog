@@ -1,0 +1,44 @@
+# BorderLog
+
+> A free web app that tracks your days in every country and warns you before you trigger tax residency or overstay a Schengen visa. No account required to start.
+
+Spend 183 days in one country and most tax authorities consider you a resident. That means they can tax your worldwide income. Every country measures it differently, though. Some count the calendar year, others run a rolling window backwards from today, and a few go by fiscal year. If you're splitting time between three or four countries, the arithmetic gets complicated fast, and most people find out they got it wrong when a tax bill shows up.
+
+BorderLog does the counting for you. You log a date and a country every time you cross a border. That's the whole input. The app figures out how many days you've accumulated in each place and warns you before you cross a threshold, using the specific measurement rule for that country. It covers 180+ countries.
+
+## Why BorderLog instead of the alternatives
+
+Most tools in this category are paid iOS subscriptions that require an account before you can add your first entry. Standalone Schengen calculators tend to be free but ignore tax residency, while dedicated tax trackers usually ignore Schengen. BorderLog is different. It's genuinely free with no paywalled features, and it runs in any browser without requiring an account to get started. Direct competitors typically charge $5 to $10 a month or around $40 a year, and many are Apple only.
+
+The app covers both tax residency and Schengen 90/180 from the same set of entries. It includes rules for 180+ countries, with a dedicated detail page for each one listing the threshold, measurement period (calendar year, rolling, fiscal, or varies), Schengen status, and a short plain language explanation of how the local rule actually works. The interface is available in 15 languages with full right to left support for Arabic.
+
+A deliberate design choice: BorderLog uses manual checkpoints instead of GPS tracking. Competing apps rely on automatic GPS, which drains the battery and needs "always on" location permission, and their reviews are full of complaints about days that silently failed to register. BorderLog's model is simpler. You log a date and a country when you cross a border, and the app handles the rest. On top of the core counting, the dashboard includes a draggable 365 day timeline for exploring any period of your travel history, color coded severity so countries that need attention jump out, future entry planning so you can see how a trip will affect your budget before you book it, and recovery date prediction that tells you exactly when old days will roll off the back of the window and free up headroom in a country you've been avoiding.
+
+## Key concepts
+
+- **Entry.** A single date marker saying "I was in country X starting on this day." It stays in effect until the next entry overrides it.
+- **Rolling window.** Most tax authorities count the last 365 days, not the calendar year. BorderLog defaults to a rolling window ending today.
+- **Per-country thresholds.** Not every country uses 183 days. BorderLog stores the threshold and measurement period (calendar year, rolling, fiscal, or varies) for 180+ countries, along with a short explanation of the local rules. Each country has its own detail page.
+- **Headroom.** Days remaining before you'd hit the threshold in a country. The app also shows recovery dates: as old days fall off the back of the window, you regain available days.
+- **Schengen 90/180.** A separate calculation from tax residency. BorderLog tracks total Schengen area presence in the last 180 days and warns when you're approaching the 90 day visa limit.
+- **Future entries.** You can plan trips in advance. The summary shows planned future days separately from days already accumulated.
+
+## Pages
+
+- [Home](https://www.borderlog.com/): Landing page with an inline entry form and product overview.
+- [Dashboard](https://www.borderlog.com/dashboard): Day count per country, summary periods (rolling 183d/365d, calendar year, custom range), and residency alerts.
+- [Schengen calculator](https://www.borderlog.com/schengen): 90/180 visa tracker with days used, days remaining, and a breakdown by country.
+- [Countries](https://www.borderlog.com/countries): Searchable directory of 180+ countries with their tax residency thresholds.
+- [Country detail](https://www.borderlog.com/countries/pt) (example): Individual page for each country showing threshold days, measurement period, Schengen status, rule explanation, and related countries.
+- [Blog](https://www.borderlog.com/blog): Articles on tax residency rules, the 183 day rule, Schengen tracking, and planning for digital nomads.
+- [Sign up](https://www.borderlog.com/auth/signup): Create a free account to sync across devices.
+
+The `/entries` page and `/auth/login` are marked noindex and are only useful to authenticated users.
+
+## What it does not do
+
+BorderLog is a tracking tool, not a tax advisor. It counts days and warns you when you're approaching a threshold, but the actual rules can be more nuanced than a simple day count. Partial days, tiebreaker treaties, and domicile tests can all change the outcome. Always confirm your situation with a tax professional.
+
+## Tech
+
+The frontend is a Nuxt 4 app written in TypeScript. The backend is an AdonisJS 7 REST API on a MySQL database. Translation files live in `apps/frontend/i18n/locales/`. Country names come from the i18n-iso-countries library so all 251 ISO 3166-1 codes are localized automatically.
