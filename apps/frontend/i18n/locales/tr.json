@@ -34,7 +34,9 @@
     "more": "Daha fazla",
     "blog": "Blog",
     "countries": "Ülkeler",
-    "contact": "İletişim"
+    "contact": "İletişim",
+    "privacy": "Privacy",
+    "github": "GitHub"
   },
   "seo": {
     "homeTitle": "Dijital göçebeler için seyahat günleri takipçisi",
@@ -423,5 +425,66 @@
     "openSchengen": "",
     "tryWidgetHeading": "",
     "tryWidgetBody": ""
+  },
+  "cookieConsent": {
+    "title": "Cookies & analytics",
+    "body": "We use Google Analytics to understand how people use BorderLog. It sets cookies and collects anonymised usage data. You can decline and the site still works exactly the same, you just won't be counted.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "learnMore": "Privacy policy"
+  },
+  "privacyPage": {
+    "seoTitle": "Privacy Policy",
+    "seoDescription": "How BorderLog collects, stores, and uses your data. Plain English, no dark patterns.",
+    "heading": "Privacy Policy",
+    "effective": "Effective {date}",
+    "intro": "BorderLog is a travel day tracker. This page explains what we collect, why, and what control you have. We've kept it short and plain — if anything's unclear, email hi{'@'}borderlog.com.",
+    "tldrHeading": "The short version",
+    "tldr": [
+      "Your travel entries are yours. We use them only to show you your dashboard. We never sell them, share them with advertisers, or use them to train AI.",
+      "Guest mode keeps everything in your browser. Nothing is sent to our servers until you create an account.",
+      "We use Google Analytics for traffic stats. EU and UK visitors are asked to opt in first; everyone else is opted in by default and can opt out anytime.",
+      "You can export or delete your data at any time from Account Settings."
+    ],
+    "collectHeading": "What we collect",
+    "collectAccountTitle": "Account data",
+    "collectAccountBody": "When you sign up: your email, your name (optional), and either a hashed password or a Google account identifier. If you upload a profile photo, we store it.",
+    "collectEntriesTitle": "Travel entries",
+    "collectEntriesBody": "The country, optional city, and date for each entry you log. This is the data you came here to track. It's used to calculate your day counts and residency status. It is never shared with third parties.",
+    "collectTechnicalTitle": "Technical data",
+    "collectTechnicalBody": "Standard server logs (IP address, user agent, request path) which our hosting provider keeps briefly for security and debugging. A locale preference cookie (\"borderlog_locale\") so the site loads in your chosen language.",
+    "collectAnalyticsTitle": "Google Analytics",
+    "collectAnalyticsBody": "We use Google Analytics 4 to see aggregate stats like how many people visit, which pages they read, and roughly where they come from. It sets cookies (_ga and _gid) and sends data to Google. For EU/UK visitors, GA is disabled until you accept the consent banner. Everywhere else, GA is on by default — you can opt out via the banner if you'd rather not be counted.",
+    "guestHeading": "Guest mode",
+    "guestBody": "If you use BorderLog without signing up, your entries live in your browser's localStorage and never touch our servers. The only data that leaves your device in guest mode is whatever Google Analytics collects (subject to the consent rules above). When you later create an account, you can choose to import your local entries.",
+    "storageHeading": "Where your data lives",
+    "storageBody": "Account data and travel entries are stored in our MySQL database, hosted in the EU. Profile photos are stored on our hosting provider's object storage. Backups are encrypted. We don't share your data with anyone except the sub-processors below.",
+    "subprocessorsHeading": "Who we share data with",
+    "subprocessorsBody": "We use a small number of third parties to run BorderLog. They only get the data they need to do their job:",
+    "subprocessors": [
+      "Google (Sign-in with Google, Analytics) — handles OAuth login and aggregate site analytics.",
+      "Our hosting provider — runs the servers and database.",
+      "Our transactional email provider — sends password resets and email-change confirmations."
+    ],
+    "subprocessorsAfter": "We do not sell your data, share it for advertising, or use it to train AI models.",
+    "rightsHeading": "Your rights",
+    "rightsBody": "You can:",
+    "rights": [
+      "See and edit your data at any time from your dashboard and Account Settings.",
+      "Export your entries by emailing hi{'@'}borderlog.com — we'll send them as JSON.",
+      "Delete your account permanently from Account Settings → Delete account. This wipes all your entries and personal data from our database. Backups are purged within 30 days.",
+      "Withdraw analytics consent by clicking Reject on the cookie banner, or by clearing the borderlog_cookie_consent value in your browser to see the banner again."
+    ],
+    "rightsAfter": "If you're in the EU or UK and want to exercise a GDPR right (access, rectification, erasure, portability, objection), email hi{'@'}borderlog.com and we'll respond within 30 days.",
+    "retentionHeading": "How long we keep things",
+    "retentionBody": "Account data and entries: until you delete your account. Server logs: up to 30 days. Analytics data: up to 14 months per Google's default retention. Backups: rotated and purged within 30 days.",
+    "securityHeading": "Security",
+    "securityBody": "Passwords are hashed (never stored in plain text). All traffic is HTTPS. Authentication uses bearer tokens that you can revoke from Account Settings → Active sessions. We're a small project, not a bank — we take reasonable care but make no perfect-security guarantees.",
+    "childrenHeading": "Children",
+    "childrenBody": "BorderLog isn't designed for children under 16. If you believe a child has created an account, email us and we'll delete it.",
+    "changesHeading": "Changes to this policy",
+    "changesBody": "If we change anything material, we'll update the effective date at the top and, for logged-in users, show a notice in-app the next time you visit.",
+    "contactHeading": "Contact",
+    "contactBody": "Questions, requests, or complaints: hi{'@'}borderlog.com."
   }
 }

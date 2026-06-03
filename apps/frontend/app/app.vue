@@ -95,7 +95,7 @@ const currentYear = new Date().getFullYear()
     </UHeader>
 
     <UMain class="!min-h-0">
-      <div class="pb-20 lg:pb-0">
+      <div class="pb-16 lg:pb-0">
         <NuxtPage />
       </div>
     </UMain>
@@ -128,11 +128,31 @@ const currentYear = new Date().getFullYear()
           >
             {{ t('nav.contact') }}
           </a>
+          <NuxtLinkLocale
+            to="/privacy"
+            class="hover:text-default transition-colors"
+          >
+            {{ t('nav.privacy') }}
+          </NuxtLinkLocale>
+          <a
+            href="https://github.com/RauppRafael/borderlog"
+            target="_blank"
+            rel="noopener"
+            :aria-label="t('nav.github')"
+            class="flex items-center hover:text-default transition-colors"
+          >
+            <UIcon
+              name="i-simple-icons-github"
+              class="size-4"
+            />
+          </a>
         </nav>
       </template>
     </UFooter>
 
     <!-- Mobile bottom navigation -->
     <LayoutBottomBar />
+
+    <LayoutCookieConsent />
   </UApp>
 </template>

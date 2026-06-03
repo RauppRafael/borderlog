@@ -119,6 +119,10 @@ export default defineNuxtConfig({
   gtag: {
     id: 'G-3103T5TLBV',
     enabled: process.env.NODE_ENV !== 'development',
+    // EU/UK visitors must opt in before GA loads (see useCookieConsent).
+    // Manual init keeps GA from loading until useCookieConsent calls
+    // initialize() on accept; non-EU visitors are auto-accepted on first load.
+    initMode: 'manual',
   },
 
   i18n: {

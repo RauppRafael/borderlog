@@ -56,6 +56,16 @@ const moreItems = computed(() => [
     icon: 'i-lucide-mail',
     onSelect: () => window.open('mailto:hi@borderlog.com'),
   },
+  {
+    label: t('nav.privacy'),
+    icon: 'i-lucide-shield-check',
+    onSelect: () => router.push(localePath('/privacy')),
+  },
+  {
+    label: t('nav.github'),
+    icon: 'i-simple-icons-github',
+    onSelect: () => window.open('https://github.com/RauppRafael/borderlog', '_blank', 'noopener'),
+  },
 ])
 </script>
 

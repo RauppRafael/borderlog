@@ -177,8 +177,28 @@ const currentYear = new Date().getFullYear()
           >
             {{ t('nav.contact') }}
           </a>
+          <NuxtLinkLocale
+            to="/privacy"
+            class="hover:text-default transition-colors"
+          >
+            {{ t('nav.privacy') }}
+          </NuxtLinkLocale>
+          <a
+            href="https://github.com/RauppRafael/borderlog"
+            target="_blank"
+            rel="noopener"
+            :aria-label="t('nav.github')"
+            class="hover:text-default transition-colors"
+          >
+            <UIcon
+              name="i-simple-icons-github"
+              class="size-4"
+            />
+          </a>
         </nav>
       </template>
     </UFooter>
+
+    <LayoutCookieConsent />
   </UApp>
 </template>
